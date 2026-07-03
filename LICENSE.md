@@ -1,4 +1,4 @@
-# 
+# Best Expensify workflow for Mac OS | Open Source Expensify workflow for PC Windows. Featuring annotation tools and real-time updates — optimized for maximum performance on every platform.
 
 
 
